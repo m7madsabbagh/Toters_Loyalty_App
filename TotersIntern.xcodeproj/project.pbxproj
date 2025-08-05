@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A2F7486F2E4200D6000AF2D4 /* TotersUICore in Frameworks */ = {isa = PBXBuildFile; productRef = A2F7486E2E4200D6000AF2D4 /* TotersUICore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A2D762942E41ED350077000C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +33,37 @@
 		A2D7629D2E41ED350077000C /* TotersInternUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TotersInternUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A2784DEC2E41F6780040CD11 /* Exceptions for "Packages" folder in "TotersIntern" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TotersUICore,
+			);
+			target = A2D762852E41ED330077000C /* TotersIntern */;
+		};
+		A2F7487A2E42153A000AF2D4 /* Exceptions for "TotersIntern" folder in "TotersIntern" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A2D762852E41ED330077000C /* TotersIntern */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A2784DE82E41F60A0040CD11 /* Packages */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A2784DEC2E41F6780040CD11 /* Exceptions for "Packages" folder in "TotersIntern" target */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
 		A2D762882E41ED330077000C /* TotersIntern */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A2F7487A2E42153A000AF2D4 /* Exceptions for "TotersIntern" folder in "TotersIntern" target */,
+			);
 			path = TotersIntern;
 			sourceTree = "<group>";
 		};
@@ -52,6 +84,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A2F7486F2E4200D6000AF2D4 /* TotersUICore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +111,7 @@
 				A2D762882E41ED330077000C /* TotersIntern */,
 				A2D762962E41ED350077000C /* TotersInternTests */,
 				A2D762A02E41ED350077000C /* TotersInternUITests */,
+				A2784DE82E41F60A0040CD11 /* Packages */,
 				A2D762872E41ED330077000C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -99,6 +133,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = A2D762A72E41ED350077000C /* Build configuration list for PBXNativeTarget "TotersIntern" */;
 			buildPhases = (
+				A2784DE72E41F52E0040CD11 /* Script: Run SwiftGen */,
 				A2D762822E41ED330077000C /* Sources */,
 				A2D762832E41ED330077000C /* Frameworks */,
 				A2D762842E41ED330077000C /* Resources */,
@@ -108,10 +143,12 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				A2784DE82E41F60A0040CD11 /* Packages */,
 				A2D762882E41ED330077000C /* TotersIntern */,
 			);
 			name = TotersIntern;
 			packageProductDependencies = (
+				A2F7486E2E4200D6000AF2D4 /* TotersUICore */,
 			);
 			productName = TotersIntern;
 			productReference = A2D762862E41ED330077000C /* TotersIntern.app */;
@@ -195,6 +232,8 @@
 			);
 			mainGroup = A2D7627D2E41ED330077000C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A2D762872E41ED330077000C /* Products */;
 			projectDirPath = "";
@@ -230,6 +269,28 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A2784DE72E41F52E0040CD11 /* Script: Run SwiftGen */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Script: Run SwiftGen";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "${SRCROOT}/BuildPhaseScripts/run_swiftgen.sh\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		A2D762822E41ED330077000C /* Sources */ = {
@@ -399,12 +460,15 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Y6L854MGB9;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TotersIntern/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -427,12 +491,15 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = Y6L854MGB9;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TotersIntern/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -558,6 +625,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A2F7486E2E4200D6000AF2D4 /* TotersUICore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TotersUICore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A2D7627E2E41ED330077000C /* Project object */;
 }
