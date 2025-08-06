@@ -1,0 +1,37 @@
+// Generated using SwiftGen — https://github.com/SwiftGen/SwiftGen
+
+import SwiftUI
+
+{% if catalogs %}
+{% set enumName %}{{param.enumName|default:"Asset"}}{% endset %}
+{% set accessModifier %}{% if param.publicAccess %}public{% else %}public{% endif %}{% endset %}
+{% macro casesEnum assets %}
+{% for asset in assets %}
+    {% if asset.type == "image" %}
+    case {{ asset.name | swiftIdentifier:"pretty" | lowerFirstWord | escapeReservedKeywords }}
+    {% elif asset.items %}
+    {% call casesEnum asset.items %}
+    {% endif %}
+{% endfor %}
+{% endmacro %}
+{% macro switchCases assets %}
+{% for asset in assets %}
+    {% if asset.type == "image" %}
+        case .{{ asset.name | swiftIdentifier:"pretty" | lowerFirstWord | escapeReservedKeywords }}: return Image("{{ asset.value }}", bundle: .module)
+    {% elif asset.items %}
+    {% call switchCases asset.items %}
+    {% endif %}
+{% endfor %}
+{% endmacro %}
+{{accessModifier}} enum {{enumName}} : CaseIterable, Equatable, Sendable {
+{% call casesEnum catalogs.first.assets %}
+
+    public var image: Image {
+        switch self {
+{% call switchCases catalogs.first.assets %}
+        }
+    }
+}
+{% else %}
+// No assets found
+{% endif %}

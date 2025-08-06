@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "select.payment.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

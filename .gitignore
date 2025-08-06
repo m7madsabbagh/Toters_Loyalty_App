@@ -9,12 +9,6 @@
 # macOS
 .DS_Store
 
-# Swift Package Manager
-.build/
-Packages/
-Package.pins
-Package.resolved
-
 # Derived Data & Build artifacts
 DerivedData/
 build/

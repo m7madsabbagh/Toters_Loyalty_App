@@ -1,0 +1,17 @@
+xcassets:
+- inputs: Sources/TotersUICore/Resources/Icons.xcassets
+  outputs:
+    templatePath: SwiftGenTemplates/images.stencil
+    output: Sources/TotersUICore/Foundation/Icons/Icon.swift
+    params:
+        enumName: Icon
+- inputs: Sources/TotersUICore/Resources/Illustrations.xcassets
+  outputs:
+    templatePath: SwiftGenTemplates/images.stencil
+    output: Sources/TotersUICore/Foundation/Illustrations/Illustration.swift
+    params:
+        enumName: Illustration
+- inputs: Sources/TotersUICore/Resources/Colors.xcassets
+  outputs:
+    templatePath: SwiftGenTemplates/colors.stencil
+    output: Sources/TotersUICore/Foundation/Colors/Color+Primitives.swift

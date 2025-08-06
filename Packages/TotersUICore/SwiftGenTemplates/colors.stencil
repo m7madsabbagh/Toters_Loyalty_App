@@ -1,0 +1,38 @@
+// Generated using SwiftGen — https://github.com/SwiftGen/SwiftGen
+
+{% if catalogs %}
+{% set forceNamespaces %}{{param.forceProvidesNamespaces|default:"true"}}{% endset %}
+{% set accessModifier %}{% if param.publicAccess %}public{% else %}public{% endif %}{% endset %}
+import SwiftUI
+
+{% macro enumBlock assets %}
+    {% call casesBlock assets %}
+{% endmacro %}
+{% macro casesBlock assets %}
+    {% for asset in assets %}
+    {% if asset.type == "color" %}
+    {{accessModifier}} static let {{asset.name|swiftIdentifier:"pretty"|lowerFirstWord|escapeReservedKeywords}} = Color("{{asset.value}}", bundle: .module)
+    {% elif asset.items and ( forceNamespaces == "true" or asset.isNamespaced == "true" ) %}
+
+    {{accessModifier}} enum {{asset.name|swiftIdentifier:"pretty"|escapeReservedKeywords}} {
+    {% filter indent:4 %}{% call casesBlock asset.items %}{% endfilter %}
+    }
+    {% elif asset.items %}
+    {% call casesBlock asset.items %}
+    {% endif %}
+    {% endfor %}
+{% endmacro %}
+extension Color {
+    {% if catalogs.count > 1 %}
+    {% for catalog in catalogs %}
+    {{accessModifier}} enum {{catalog.name|swiftIdentifier:"pretty"|escapeReservedKeywords}} {
+    {% filter indent:4 %}{% call enumBlock catalog.assets %}{% endfilter %}
+    }
+    {% endfor %}
+    {% else %}
+    {% call enumBlock catalogs.first.assets %}
+    {% endif %}
+}
+{% else %}
+// No assets found
+{% endif %}
