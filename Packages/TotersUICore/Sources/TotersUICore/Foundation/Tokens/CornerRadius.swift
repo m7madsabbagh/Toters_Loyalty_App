@@ -1,5 +1,5 @@
 import CoreFoundation
-
+import Foundation
 /// An enumeration representing predefined corner radius values.
 ///
 /// - Source: https://www.figma.com/design/oGZSqmy9sX0eREw5c1hvWP/Customer-Library?node-id=9786-965&t=dyMcZ6o6KVcjTAZo-0

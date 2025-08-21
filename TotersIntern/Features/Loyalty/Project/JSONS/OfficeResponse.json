@@ -1,0 +1,36 @@
+
+{
+  "categories": ["food", "groceries"],
+  "offers": [
+    {
+      "id": "o1",
+      "category": "food",
+      "title": "Get 10 Free Deliveries!",
+      "subtitle": "Unlock 10 free deliveries. T&C apply",
+      "points": 145000 ,
+      "cta": "Redeem points",
+      "image_name": "scooter.image",
+      "primary_color": "#00B492"
+    },
+    {
+      "id": "o2",
+      "category": "groceries",
+      "title": "Free Grocery Delivery",
+      "subtitle": "Save on weekly orders",
+      "points": 95000,
+      "cta": "Redeem points",
+      "image_name": "scooter.image",
+      "primary_color": "#00B492"
+    },
+    {
+      "id": "o3",
+      "category": "food",
+      "title": "BOGO Meals",
+      "subtitle": "Selected restaurants only",
+      "points": 120000,
+      "cta": "Redeem points",
+      "image_name": "scooter.image",
+      "primary_color": "#00B492"
+    }
+  ]
+}

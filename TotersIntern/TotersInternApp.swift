@@ -7,6 +7,7 @@
 
 import Factory
 import SwiftUI
+import TotersUICore
 
 @main
 struct TotersInternApp: App {
