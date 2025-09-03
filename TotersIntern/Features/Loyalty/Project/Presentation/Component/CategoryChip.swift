@@ -25,7 +25,10 @@ struct CategoryChip: View {
                 )
                 .foregroundColor(Color.Text.Default.primary)
                 .contentShape(Capsule())
+                
         }
         .buttonStyle(.plain)
+       
     }
+        
 }

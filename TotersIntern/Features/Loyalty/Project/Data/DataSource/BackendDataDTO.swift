@@ -7,6 +7,7 @@ struct BackendDataDTO: Decodable {
     let categories: [String]?
     let offers: [OfferDTO]?
     let faqs: [FAQDTO]?
+    let howItWorks: [HowItWorksDTO]?
     
     private enum CodingKeys: String, CodingKey {
         case tiers
@@ -15,5 +16,6 @@ struct BackendDataDTO: Decodable {
         case categories
         case offers
         case faqs
+        case howItWorks = "how_it_works"
     }
 }

@@ -3,13 +3,18 @@ import TotersUICore
 
 struct PointsPill: View {
     let points: Int
-    var isComplete: Bool
-    
-    private var accent: Color {
-        isComplete
-        ? Color.Background.Loyalty.primary2
-        : Color.Background.Brand.primary
-    }
+    let tierId: String
+       
+       private var accent: Color {
+           switch tierId {
+           case "1":
+               return Color.Background.Brand.primary
+           case "2":
+               return Color.Background.Loyalty.primary2
+           default:
+               return Color.gray.opacity(0.2)
+           }
+       }
     
     var body: some View {
         HStack(spacing: Spacing.xSmall) {

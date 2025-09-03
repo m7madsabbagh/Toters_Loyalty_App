@@ -24,28 +24,28 @@ struct TierComponentView: View {
                             ordersRequired:  viewModel.pointsInfo.ordersRequired
                         )
                         
+
                         
                         Text("How it works")
                             .font(.h3(.semiBold))
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .padding(.vertical, Spacing.large)
-                        HowItWorksView()
+                        HowItWorksView(howItWorks: viewModel.pointsInfo.howItWorks)
+
+
                         
                         Text("Have questions? ")
                             .font(.h3(.semiBold))
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .padding(.vertical, Spacing.large)
                         
-                        QuestionsView(questions: [
-                            QuestionItem(question: "How can I use my credits?", answer: "You can apply credits during checkout."),
-                            QuestionItem(question: "What’s the difference between credits and Toters Cash?", answer: "Credits are rewards, Toters Cash is your balance."),
-                            QuestionItem(question: "What are store-specific credits?", answer: "They can only be used at certain stores.")
-                        ],
-                                      onExpand: { id in
-                                        withAnimation {
-                                            proxy.scrollTo(id, anchor: .bottom)
+                        QuestionsView(
+                            questions: viewModel.pointsInfo.faqs,
+                            onExpand: { id in
+                                withAnimation {
+                                    proxy.scrollTo(id, anchor: .bottom)
+                                }
                             }
-                        }
                         )
                 
                     }

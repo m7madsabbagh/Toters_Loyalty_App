@@ -1,30 +1,40 @@
 import SwiftUI
+import TotersUICore
 
 struct OffersCarousel: View {
     let offers: [Offer]
     let ordersCompleted: Int
     let ordersRequired: Int
-    @State private var currentIndex: Int = 0
-
+    
     var body: some View {
         GeometryReader { geo in
             ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 48) {
+                HStack(spacing: Spacing.xxLarge) {
                     ForEach(Array(offers.enumerated()), id: \.offset) { idx, offer in
-                        OfferCard(
-                            offer: offer,
-                            ordersCompleted: ordersCompleted,
-                            ordersRequired: ordersRequired
-                        )
-                        .id(idx)
+                        GeometryReader { cardGeo in
+                            let cardMidX = cardGeo.frame(in: .global).midX
+                            let screenMidX = geo.size.width / 2
+                            let distance = cardMidX - screenMidX
+                            let relative = distance / screenMidX
+                            let rotation = relative * 12
+                            
+                            OfferCard(
+                                offer: offer,
+                                ordersCompleted: ordersCompleted,
+                                ordersRequired: ordersRequired
+                            )
+                            .rotationEffect(.degrees(rotation))
+                            .scaleEffect(1 - abs(relative) * 0.1)
+                        }
+                        .frame(width: 225, height: 300)
                     }
                 }
                 .padding(.horizontal, (geo.size.width - 225) / 2)
                 .scrollTargetLayout()
             }
             .scrollTargetBehavior(.viewAligned)
-            .padding(.horizontal, -2)
+            .scrollClipDisabled()
         }
-        .frame(height: 300)
+        .frame(height: 320)
     }
 }

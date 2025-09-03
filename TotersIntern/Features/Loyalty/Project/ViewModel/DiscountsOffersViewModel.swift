@@ -34,10 +34,29 @@ struct DiscountsOffersSection: View {
     
     var body: some View {
         VStack(alignment: .leading) {
-            Text("Discounts & Offers")
-                .font(.h3(.semiBold))
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.horizontal, Spacing.xLarge)
+            HStack{
+                Text("Discounts & Offers")
+                    .font(.h3(.semiBold))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, Spacing.xLarge)
+                
+                Spacer()
+                
+                ZStack {
+                    Circle()
+                        .fill(Color.Background.Neutrals.secondary) // background circle
+                        .frame(width: 32, height: 32)              // ← circle size
+                    
+                    Image(systemName: "arrow.right")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(width: 16, height: 16)              // ← arrow size
+                        .foregroundStyle(Color.Icon.Default.primary)
+                }
+                .padding(.horizontal, 16)
+                
+            }
+            
             
             CategoryPills(selected: $vm.selected)
                 .padding(.horizontal, Spacing.medium)
@@ -58,5 +77,5 @@ struct DiscountsOffersSection: View {
         }
         
     }
-       
+    
 }

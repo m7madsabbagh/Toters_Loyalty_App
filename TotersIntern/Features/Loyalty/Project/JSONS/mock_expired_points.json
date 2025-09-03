@@ -1,0 +1,16 @@
+{
+    "errors": false,
+    "data": {
+        "total_count" : 2,
+        "points_history": [
+            {
+                "points": -250,
+                "date": "Jan 15, 2024"
+            },
+            {
+                "points": -75,
+                "date": "Feb 01, 2024"
+            }
+        ]
+    }
+}

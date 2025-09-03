@@ -3,7 +3,6 @@ import SwiftUI
 
 public struct Tier: Identifiable {
     public let id = UUID()
-    
     public let name: String
     public let level: Int
     public let maxLevel: Int

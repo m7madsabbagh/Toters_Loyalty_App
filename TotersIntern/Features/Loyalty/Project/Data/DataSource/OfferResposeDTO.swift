@@ -7,6 +7,7 @@ struct OffersResponseDTO: Decodable {
 
 struct OfferDTO: Decodable {
     let id: String
+    let tier_id: String
     let category: String
     let title: String
     let subtitle: String
@@ -14,19 +15,23 @@ struct OfferDTO: Decodable {
     let cta: String
     let image_name: String?
     let primary_color: String
+    let description: String
 }
 
 extension OfferDTO {
-    func toDomain() -> Offer {
+    func toDomain(isComplete: Bool = false) -> Offer {
         Offer(
             id: id,
+            tierId: tier_id,
             category: OfferCategory(rawValue: category) ?? .food,
             title: title,
             subtitle: subtitle,
             points: points,
             cta: cta,
             imageName: image_name,
-            primaryColor: Color(hex: primary_color) ?? Color(red: 0/255, green: 180/255, blue: 146/255)
+            primaryColor: Color(hex: primary_color) ?? Color(red: 0/255, green: 180/255, blue: 146/255),
+            description: description,
+            isComplete: isComplete
         )
     }
 }

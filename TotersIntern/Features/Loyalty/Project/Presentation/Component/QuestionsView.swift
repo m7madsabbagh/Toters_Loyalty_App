@@ -58,14 +58,3 @@ struct QuestionsView: View {
 }
 
 
-struct QuestionsView_Previews: PreviewProvider {
-    static var previews: some View {
-        QuestionsView(questions: [
-            QuestionItem(question: "How can I use my credits?", answer: "You can apply credits at checkout..."),
-            QuestionItem(question: "What’s the difference between credits and Totes Cash?", answer: "Credits are earned via promotions, whereas Totes Cash is redeemed only at partner stores."),
-            QuestionItem(question: "What are store‑specific credits?", answer: "These can only be used in the store where they were issued.")
-        ], onExpand: {_ in})
-        .previewLayout(.sizeThatFits)
-        .padding()
-    }
-}

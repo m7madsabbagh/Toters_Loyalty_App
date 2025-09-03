@@ -1,4 +1,3 @@
-
 import SwiftUI
 import TotersUICore
 
@@ -22,8 +21,11 @@ public enum HowItWorksTab: String, CaseIterable {
 
 public struct HowItWorksView: View {
     @State private var selectedTab: HowItWorksTab = .green
+    let howItWorks: [Int: [HowItWorksItem]]
 
-    public init() {}
+    public init(howItWorks: [Int: [HowItWorksItem]]) {
+        self.howItWorks = howItWorks
+    }
 
     public var body: some View {
         VStack(spacing: Spacing.medium) {
@@ -35,7 +37,9 @@ public struct HowItWorksView: View {
                     .shadow(.card)
                 
                 VStack(spacing: Spacing.xSmall) {
-                    let items = selectedTab == .green ? HowItWorksData.greenItems : HowItWorksData.goldItems
+                    let items = selectedTab == .green
+                        ? howItWorks[1] ?? []
+                        : howItWorks[2] ?? []
                     
                     ForEach(items) { item in
                         HowItWorksRow(item: item, backgroundColor: selectedTab.backgroundColor)
@@ -46,13 +50,6 @@ public struct HowItWorksView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.vertical, -24)
-    }
-}
-
-struct HowItWorksView_Previews: PreviewProvider {
-    static var previews: some View {
-        HowItWorksView()
-            .previewLayout(.sizeThatFits)
     }
 }
 

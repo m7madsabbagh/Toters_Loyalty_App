@@ -37,8 +37,6 @@ struct PointsProgressView: View {
                     benefits: viewModel.pointsInfo.benefits
                 )
                 .padding(.vertical, Spacing.xLarge)
-                
-                
             }
             
             .padding(.horizontal, Spacing.medium)
@@ -64,7 +62,7 @@ struct PointsProgressView: View {
 
 struct PointsProgressView_Previews: PreviewProvider {
     static var previews: some View {
-        NavigationView {
+        NavigationStack {
             PointsProgressView(viewModel: PointsViewModel())
         }
     }

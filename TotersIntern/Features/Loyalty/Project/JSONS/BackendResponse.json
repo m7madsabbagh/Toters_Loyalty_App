@@ -1,134 +1,232 @@
 {
-  "errors": false,
-  "data": {
-    "tiers": [
-      {
-        "id": 1,
-        "title": "Green",
-        "image": "url",
-        "background_color": "#00B492",
-        "weight": 1,
-        "previous_tier_id": null,
-        "next_tier_id": 2
-      },
-      {
-        "id": 2,
-        "title": "Gold",
-        "image": "url",
-        "background_color": "#C99D4D",
-        "weight": 2,
-        "previous_tier_id": 1,
-        "next_tier_id": null
-      }
-    ],
-    "loyalty_tier": {
-      "id": 1,
-      "points": "175000 Points",
-      "qualifying_order_count": 10,
-      "completed_order_count": 10,
-      "current_tier_message": "<name>, your current tier is <tier>",
-      "completion_message": "<x> more orders to reach <tier>",
-      "expiring_message": "300 points expiring soon!"
-    },
-    "benefits": [
-      {
-        "id": 1,
-        "title": "Priority support",
-        "icon_url": "https://cdn-icons-png.flaticon.com/512/9374/9374926.png",
-        "onboarding_title": "Priority support",
-        "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
-        "onboarding_image_url": "https://www.skullcandy.ca/cdn/shop/files/Riff2_buy_box_black_2_676d7a3e-c296-4dd0-be43-c363e4863dd1.png?v=1712158067&width=1445"
-      },
-      {
-        "id": 2,
-        "title": "Exclusive offers",
-        "icon_url": "https://cdn-icons-png.flaticon.com/256/10473/10473619.png",
-        "onboarding_title": "Exclusive offers",
-        "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
-        "onboarding_image_url": "https://freepngimg.com/save/54018-grocery-free-hq-image/441x500"
-      },
-      {
-        "id": 3,
-        "title": "Reward points",
-        "icon_url": "https://cdn-icons-png.flaticon.com/512/10693/10693132.png",
-        "onboarding_title": "Reward points",
-        "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
-        "onboarding_image_url": "https://static.vecteezy.com/system/resources/thumbnails/044/776/859/small_2x/gold-coins-isolated-on-transparent-background-png.png"
-      },
-      {
-        "id": 4,
-        "title": "Free meals & groceries",
-        "icon_url": "https://cdn-icons-png.flaticon.com/512/6586/6586898.png",
-        "onboarding_title": "Free meals & groceries",
-        "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
-        "onboarding_image_url": "https://t4.ftcdn.net/jpg/07/34/20/57/360_F_734205716_ainduoehFArAOrxbdju5MG6gd8WjfBYl.jpg"
-      }
-    ],
-
-    "categories": ["food", "groceries"],
-    "offers": [
-      {
-        "id": "o1",
-        "category": "food",
-        "title": "Get 10 Free Deliveries!",
-        "subtitle": "Unlock 10 free deliveries. T&C apply",
-        "points": 145000,
-        "cta": "Redeem points",
-        "image_name": "scooter.image",
-        "primary_color": "#00B492"
-      },
-      {
-        "id": "o2",
-        "category": "groceries",
-        "title": "Free Grocery Delivery",
-        "subtitle": "Save on weekly orders",
-        "points": 95000,
-        "cta": "Redeem points",
-        "image_name": "scooter.image",
-        "primary_color": "#00B492"
-      },
-      {
-        "id": "o3",
-        "category": "food",
-        "title": "BOGO Meals",
-        "subtitle": "Selected restaurants only",
-        "points": 120000,
-        "cta": "Redeem points",
-        "image_name": "scooter.image",
-        "primary_color": "#00B492"
-      },
-      {
-        "id": "o4",
-        "category": "food",
-        "title": "BOGO Meals",
-        "subtitle": "Selsected restaurants only",
-        "points": 1200300,
-        "cta": "Redeesm points",
-        "image_name": "scooter.image",
-        "primary_color": "#00B492"
-      },
-      {
-        "id": "o5",
-        "category": "food",
-        "title": "BOGO Meals",
-        "subtitle": "Selsected restaurants only",
-        "points": 1200300,
-        "cta": "Redeesm points",
-        "image_name": "scooter.image",
-        "primary_color": "#00B492"
-      },
-      {
-        "id": "o6",
-        "category": "food",
-        "title": "BOGO Meals",
-        "subtitle": "Selsected restaurants only",
-        "points": 1200300,
-        "cta": "Redeesm points",
-        "image_name": "scooter.image",
-        "primary_color": "#00B492"
-      }
-      
-    ]
- 
-  }
+    "errors": false,
+    "data": {
+        "tiers": [
+            {
+                "id": 1,
+                "title": "Green",
+                "image": "url",
+                "background_color": "#00B492",
+                "weight": 1,
+                "previous_tier_id": null,
+                "next_tier_id": 2
+            },
+            {
+                "id": 2,
+                "title": "Gold",
+                "image": "url",
+                "background_color": "#C99D4D",
+                "weight": 2,
+                "previous_tier_id": 1,
+                "next_tier_id": null
+            }
+        ],
+        "loyalty_tier": {
+            "id": 1,
+            "points": "175000 Points",
+            "qualifying_order_count": 10,
+            "completed_order_count": 10,
+            "current_tier_message": "<name>, your current tier is <tier>",
+            "completion_message": "<x> more orders to reach <tier>",
+            "expiring_message": "125 points expiring soon!"
+        },
+        "benefits": [
+            {
+                "id": 1,
+                "title": "Priority support",
+                "icon_url": "https://cdn-icons-png.flaticon.com/512/9374/9374926.png",
+                "onboarding_title": "Priority support",
+                "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
+                "onboarding_image_url": "https://www.skullcandy.ca/cdn/shop/files/Riff2_buy_box_black_2_676d7a3e-c296-4dd0-be43-c363e4863dd1.png?v=1712158067&width=1445"
+            },
+            {
+                "id": 2,
+                "title": "Exclusive offers",
+                "icon_url": "https://cdn-icons-png.flaticon.com/256/10473/10473619.png",
+                "onboarding_title": "Exclusive offers",
+                "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
+                "onboarding_image_url": "https://freepngimg.com/save/54018-grocery-free-hq-image/441x500"
+            },
+            {
+                "id": 3,
+                "title": "Reward points",
+                "icon_url": "https://cdn-icons-png.flaticon.com/512/10693/10693132.png",
+                "onboarding_title": "Reward points",
+                "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
+                "onboarding_image_url": "https://static.vecteezy.com/system/resources/thumbnails/044/776/859/small_2x/gold-coins-isolated-on-transparent-background-png.png"
+            },
+            {
+                "id": 4,
+                "title": "Free meals & groceries",
+                "icon_url": "https://cdn-icons-png.flaticon.com/512/6586/6586898.png",
+                "onboarding_title": "Free meals & groceries",
+                "onboarding_description": "You earn 90 reward point for every LBP 2,000 you spend on a store with an 'Earn Points' tag.",
+                "onboarding_image_url": "https://png.pngtree.com/png-vector/20240726/ourmid/pngtree-tasty-burger-and-fries-isolated-on-transparent-background-png-image_13236874.png"
+            }
+        ],
+        
+        "categories": ["food", "groceries"],
+        "offers": [
+            {
+                "id": "o1",
+                "tier_id": "1",
+                "category": "food",
+                "title": "Get 10 Free Deliveries!",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 145000,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Save up to LBP 70,000 on every order except retail stores, grocery stores, Malak al Tawouk, Starbucks and stores with the 'limited tracking' tag."
+            },
+            {
+                "id": "o7",
+                "tier_id": "2",
+                "category": "food",
+                "title": "Get 10 Free Deliveries!",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 145000,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Save up to LBP 70,000 on every order except retail stores, grocery stores, Malak al Tawouk, Starbucks and stores with the 'limited tracking' tag."
+            },
+            {
+                "id": "o8",
+                "tier_id": "2",
+                "category": "food",
+                "title": "Get 10 Free Deliveries!",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 145000,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Save up to LBP 70,000 on every order except retail stores, grocery stores, Malak al Tawouk, Starbucks and stores with the 'limited tracking' tag."
+            },
+            {
+                "id": "o9",
+                "tier_id": "1",
+                "category": "food",
+                "title": "Get 10 Free Deliveries!",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 145000,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Save up to LBP 70,000 on every order except retail stores, grocery stores, Malak al Tawouk, Starbucks and stores with the 'limited tracking' tag."
+            },
+            {
+                "id": "o2",
+                "tier_id": "1",
+                "category": "groceries",
+                "title": "Free Grocery Delivery",
+                "subtitle": "Save on weekly orders",
+                "points": 95000,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Enjoy free grocery deliveries on selected stores with Toters loyalty program."
+            },
+            {
+                "id": "o3",
+                "tier_id": "1",
+                "category": "food",
+                "title": "Get 10 Free Deliveries",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 140000,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Buy one get one free on selected meals from partner restaurants."
+            },
+            {
+                "id": "o4",
+                "tier_id": "1",
+                "category": "food",
+                "title": "Get 10 Free Deliveries",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 1200300,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Exclusive buy-one-get-one offers available this month only."
+            },
+            {
+                "id": "o5",
+                "tier_id": "1",
+                "category": "food",
+                "title": "Get 10 Free Deliveries",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 1200300,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Redeem your points for free meals with our loyalty program."
+            },
+            {
+                "id": "o6",
+                "tier_id": "1",
+                "category": "food",
+                "title": "Get 10 Free Deliveries",
+                "subtitle": "Unlock 10 free deliveries. T&C apply",
+                "points": 1200300,
+                "cta": "Redeem points",
+                "image_name": "scooter.image",
+                "primary_color": "#00B492",
+                "description": "Stay loyal, earn more, and enjoy buy-one-get-one meals."
+            }
+        ],
+        
+        "faqs": [
+            {
+                "id": 1,
+                "question": "How can I use my credits?",
+                "answer": "You can use your credits at checkout to get discounts."
+            },
+            {
+                "id": 2,
+                "question": "What’s the difference between credits and Toters Cash?",
+                "answer": "Credits are rewards; Toters Cash is your balance."
+            },
+            {
+                "id": 3,
+                "question": "What are store-specific credits?",
+                "answer": "Credits that can only be used at certain stores."
+            }
+        ],
+        
+        
+        "how_it_works": [
+            {
+                "tier_id": 1,
+                "details": [
+                    {
+                        "image": "https://icons.iconarchive.com/icons/microsoft/fluentui-emoji-flat/512/Green-Heart-Flat-icon.png",
+                        "desc": "As a Toters customer, you automatically enter the Green tier."
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/10692/10692961.png",
+                        "desc": "You earn 60 reward points for every LBP 2,000 you spend."
+                    },
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/256/11137/11137678.png",
+                        "desc": "Complete 10 orders per month to reach Gold tier."
+                    }
+                ]
+            },
+            {
+                "tier_id": 2,
+                "details": [
+                    {
+                        "image": "https://cdn-icons-png.flaticon.com/512/10692/10692961.png",
+                        "desc": "You earn 120 reward points for every LBP 2,000 you spend."
+                    },
+                    {
+                        "image": "https://img.freepik.com/premium-photo/3d-left-tilted-view-rendering-illustration-gold-trophy-with-stars-label-coated-good-award_477250-162.jpg?w=360",
+                        "desc": "Maintain 10 orders per month to stay Gold and unlock exclusive offers."
+                    }
+                ]
+            }
+        ]
+    }
 }

@@ -1,4 +1,4 @@
-
+import Foundation
 
 public struct FAQDTO: Codable {
     public let id: Int

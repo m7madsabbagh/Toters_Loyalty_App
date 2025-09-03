@@ -23,7 +23,7 @@ struct PointsSummaryView: View {
             .lineSpacing(0)
             .foregroundColor(Color.Text.Error.primary)
         
-        Text("\(userName), your current tier is \(tierName)")
+        Text("\(userName), your current tier is Gold")
             .font(.subheadline)
             .font(.h4(.semiBold))
             .foregroundColor(Color.Text.Default.primary)

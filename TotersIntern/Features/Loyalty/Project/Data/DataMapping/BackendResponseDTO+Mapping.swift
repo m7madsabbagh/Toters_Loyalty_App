@@ -23,7 +23,14 @@ extension BackendResponseDTO {
         )
         
         let domainBenefits = data.benefits.map {$0.toModel()}
-        let domainOffers = data.offers?.map { $0.toDomain() } ?? []
+        let domainOffers = data.offers?.map {
+            $0.toDomain(isComplete: data.loyaltyTier.completedOrderCount >= data.loyaltyTier.qualifyingOrderCount)} ?? []
+        let domainFAQs = data.faqs?.map { $0.toQuestionItem() } ?? []
+        let domainHowItWorks = Dictionary(
+            uniqueKeysWithValues: (data.howItWorks ?? []).map { dto in
+                (dto.tierId, dto.toItems())
+            }
+        )
         
         return PointsInfo(
             offers: domainOffers,
@@ -34,7 +41,9 @@ extension BackendResponseDTO {
             currentTierMessage: loyalty.currentTierMessage,
             completionMessage: loyalty.completionMessage,
             expiringMessage: loyalty.expiringMessage,
-            benefits: domainBenefits
+            benefits: domainBenefits,
+            faqs: domainFAQs,
+            howItWorks: domainHowItWorks
         )
     }
 }

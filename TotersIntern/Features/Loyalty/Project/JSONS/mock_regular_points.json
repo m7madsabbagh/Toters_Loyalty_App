@@ -1,0 +1,16 @@
+{
+    "errors": false,
+    "data": {
+        "total_count": 32,
+        "points_history": [
+            { "id": 1, "points": 50, "date": "Aug 20, 14:30", "type": "earned", "amount": 150000, "currency": "LBP", "store_id": 1, "store_name": "Starbucks", "store_image": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png" },
+            { "id": 2, "points": -100, "date": "Aug 20, 09:15", "type": "used", "amount": 300000, "currency": "LBP", "store_id": 2, "store_name": "Roadster Diner", "store_image": "https://www.nicepng.com/png/full/373-3730041_roadster-diner-new-logo-png.png" },
+            { "id": 103, "points": 300, "date": "Aug 12, 12:50", "type": "earned", "amount": 780000, "currency": "LBP", "store_id": 3, "store_name": "The German Outlet", "store_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeHOb8pUxCUU6t2ObWeHRnrKYJxtOI9Rtngw&s" },
+            { "id": 104, "points": -500, "date": "Aug 12, 11:20", "type": "used", "amount": 1200000, "currency": "LBP", "store_id": 4, "store_name": "Dunkin'Donuts - Zalqa", "store_image": "https://toppng.com/uploads/preview/dunkin-donuts-png-logo-dunkin-donuts-logo-official-11562868407no15ihftdi.png" },
+            { "id": 105, "points": 150, "date": "Aug 11, 09:15", "type": "earned", "amount": 450000, "currency": "LBP", "store_id": 5, "store_name": "Casper & Gambini's", "store_image": "https://images.deliveryhero.io/image/hungerstation/restaurant/logo/51f9ef271cd5c5fda41b6cf1f2c12967.jpg?width=256&quality=75&webp=true" },
+            { "id": 106, "points": 80, "date": "Aug 10, 19:30", "type": "earned", "amount": 240000, "currency": "LBP", "store_id": 1, "store_name": "Starbucks", "store_image": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/Starbucks_Corporation_Logo_2011.svg/1200px-Starbucks_Corporation_Logo_2011.svg.png" },
+            { "id": 107, "points": -200, "date": "Aug 09, 14:00", "type": "used", "amount": 600000, "currency": "LBP", "store_id": 2, "store_name": "Roadster Diner", "store_image": "https://www.nicepng.com/png/full/373-3730041_roadster-diner-new-logo-png.png" },
+            { "id": 108, "points": 400, "date": "Aug 08, 12:00", "type": "earned", "amount": 950000, "currency": "LBP", "store_id": 3, "store_name": "The German Outlet", "store_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeHOb8pUxCUU6t2ObWeHRnrKYJxtOI9Rtngw&s" }
+        ]
+    }
+}

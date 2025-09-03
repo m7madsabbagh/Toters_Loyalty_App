@@ -9,6 +9,7 @@ struct CategoryPills: View {
             pill(.food)
             pill(.groceries)
         }
+        .padding(.horizontal, Spacing.medium)
     }
 
     @ViewBuilder

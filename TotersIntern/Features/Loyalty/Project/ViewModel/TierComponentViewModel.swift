@@ -14,14 +14,16 @@ public final class TierComponentViewModel: ObservableObject {
 
         let placeholderTier = Tier(name: "Green", level: 0, maxLevel: 10)
         self.pointsInfo = PointsInfo(
-            totalPoints: 0,
+            offers: [], totalPoints: 0,
             tier: placeholderTier,
             ordersCompleted: 0,
             ordersRequired: 10,
             currentTierMessage: "",
             completionMessage: "",
             expiringMessage: "",
-            benefits: []
+            benefits: [],
+            faqs: [],
+            howItWorks: [:]
         )
 
         Task { await loadPoints() }
